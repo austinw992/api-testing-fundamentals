@@ -1,0 +1,54 @@
+<testsuites id="" name="" tests="21" failures="0" skipped="0" errors="0" time="1.4022750000000002">
+<testsuite name="fundamentals/01-status-codes.spec.ts" timestamp="2026-07-11T01:23:37.884Z" hostname="" tests="5" failures="0" skipped="0" time="2.108" errors="0">
+<testcase name="Fundamentals: status codes › GET on a collection returns 200" classname="fundamentals/01-status-codes.spec.ts" time="0.395">
+</testcase>
+<testcase name="Fundamentals: status codes › GET on an existing resource returns 200" classname="fundamentals/01-status-codes.spec.ts" time="0.403">
+</testcase>
+<testcase name="Fundamentals: status codes › GET on a non-existent resource returns 404" classname="fundamentals/01-status-codes.spec.ts" time="0.397">
+</testcase>
+<testcase name="Fundamentals: status codes › POST that creates a resource returns 201" classname="fundamentals/01-status-codes.spec.ts" time="0.484">
+</testcase>
+<testcase name="Fundamentals: status codes › response Content-Type is application/json" classname="fundamentals/01-status-codes.spec.ts" time="0.429">
+</testcase>
+</testsuite>
+<testsuite name="fundamentals/02-headers-and-auth.spec.ts" timestamp="2026-07-11T01:23:37.884Z" hostname="" tests="2" failures="0" skipped="0" time="0.852" errors="0">
+<testcase name="Fundamentals: headers and auth › requests include a Content-Type of application/json" classname="fundamentals/02-headers-and-auth.spec.ts" time="0.437">
+</testcase>
+<testcase name="Fundamentals: headers and auth › a custom header can be attached to an individual request" classname="fundamentals/02-headers-and-auth.spec.ts" time="0.415">
+</testcase>
+</testsuite>
+<testsuite name="fundamentals/03-schema-validation.spec.ts" timestamp="2026-07-11T01:23:37.884Z" hostname="" tests="3" failures="0" skipped="0" time="1.292" errors="0">
+<testcase name="Fundamentals: schema validation › a single post matches the expected schema" classname="fundamentals/03-schema-validation.spec.ts" time="0.406">
+</testcase>
+<testcase name="Fundamentals: schema validation › a list of posts matches the expected schema" classname="fundamentals/03-schema-validation.spec.ts" time="0.422">
+</testcase>
+<testcase name="Fundamentals: schema validation › schema validation fails loudly when a field is the wrong type" classname="fundamentals/03-schema-validation.spec.ts" time="0.464">
+</testcase>
+</testsuite>
+<testsuite name="fundamentals/04-error-handling.spec.ts" timestamp="2026-07-11T01:23:37.884Z" hostname="" tests="3" failures="0" skipped="0" time="0.5" errors="0">
+<testcase name="Fundamentals: error handling › requesting a non-existent resource does not throw — it returns a 404 to assert on" classname="fundamentals/04-error-handling.spec.ts" time="0.389">
+</testcase>
+<testcase name="Fundamentals: error handling › a failed response can still be parsed without throwing" classname="fundamentals/04-error-handling.spec.ts" time="0.031">
+</testcase>
+<testcase name="Fundamentals: error handling › an empty request body on POST is accepted or rejected, not silently ignored" classname="fundamentals/04-error-handling.spec.ts" time="0.08">
+</testcase>
+</testsuite>
+<testsuite name="fundamentals/05-data-driven.spec.ts" timestamp="2026-07-11T01:23:37.884Z" hostname="" tests="8" failures="0" skipped="0" time="0.486" errors="0">
+<testcase name="Fundamentals: data-driven testing › create handles a title that is empty string" classname="fundamentals/05-data-driven.spec.ts" time="0.048">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › create handles a title that is only whitespace" classname="fundamentals/05-data-driven.spec.ts" time="0.045">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › create handles a title that is very long (10k chars)" classname="fundamentals/05-data-driven.spec.ts" time="0.117">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › create handles a title that is contains emoji" classname="fundamentals/05-data-driven.spec.ts" time="0.047">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › create handles a title that is contains unicode" classname="fundamentals/05-data-driven.spec.ts" time="0.046">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › filtering by userId=1 returns only that user&apos;s posts" classname="fundamentals/05-data-driven.spec.ts" time="0.041">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › filtering by userId=2 returns only that user&apos;s posts" classname="fundamentals/05-data-driven.spec.ts" time="0.094">
+</testcase>
+<testcase name="Fundamentals: data-driven testing › filtering by userId=3 returns only that user&apos;s posts" classname="fundamentals/05-data-driven.spec.ts" time="0.048">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,18 @@
+{
+  "name": "api-testing-fundamentals",
+  "version": "1.0.0",
+  "description": "A reusable, expandable API test automation base covering core fundamentals: config, auth, retries, schema validation, error handling, and data-driven testing.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.7.0",
+    "typescript": "^5.6.0",
+    "zod": "^3.23.8",
+    "dotenv": "^16.4.5"
+  }
+}
